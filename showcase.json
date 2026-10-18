@@ -1,0 +1,22 @@
+{
+  "name": "terminal-keep-alive",
+  "repo": "terminal-keep-alive",
+  "pitch": "Small Python script that keeps a computer from going idle with tiny random mouse moves and occasional scrolls.",
+  "status": "v1",
+  "version": "1.0.0",
+  "kind": "tool",
+  "started": "2026-02-18",
+  "updated": "2026-02-18",
+  "tech": ["Python", "PyAutoGUI"],
+  "links": {
+    "landing": "",
+    "play": "",
+    "devlog": ""
+  },
+  "hero": {
+    "gif": "",
+    "poster": "",
+    "clip": ""
+  },
+  "credits": []
+}
